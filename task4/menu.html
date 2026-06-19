@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Menu | Hearth & Ember</title>
+  <meta name="description" content="Browse the full Hearth & Ember menu — wood-fired pizza, smoked BBQ, burgers, fast bites, drinks, and desserts. Search and filter by category.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar navbar--solid" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand">
+        <svg class="navbar__logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 4C20 4 11 13 11 22.5C11 28.8513 14.9249 33.5 20 33.5C25.0751 33.5 29 28.8513 29 22.5C29 19 27 16 27 16C27 16 26 19.5 23.5 21C23.5 21 25 14 20 4Z" fill="currentColor"/>
+        </svg>
+        <span class="navbar__name">Hearth&nbsp;&amp;&nbsp;Ember</span>
+      </a>
+
+      <div class="navbar__menu" id="primaryNav">
+        <nav class="navbar__nav">
+          <a href="menu.html" class="is-active">Menu</a>
+          <a href="about.html">About</a>
+          <a href="index.html#why-us">Why Us</a>
+          <a href="index.html#testimonials">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="index.html#reserve" class="btn btn--ember navbar__cta">Reserve a Table</a>
+      </div>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MENU HERO ===== -->
+  <section class="menu-hero">
+    <div class="menu-hero__media">
+      <img src="https://picsum.photos/seed/menu-banner/1800/700" alt="" loading="eager">
+      <div class="menu-hero__overlay"></div>
+    </div>
+
+    <div class="menu-hero__content">
+      <p class="eyebrow eyebrow--light">Hearth &amp; Ember</p>
+      <h1>Our Full Menu</h1>
+      <p>Wood-fired, slow-smoked, and made to share. Search for something specific, or browse by category below.</p>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH + FILTERS ===== -->
+  <section class="menu-toolbar" role="search">
+    <div class="menu-toolbar__inner">
+      <div class="menu-search">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M20 20L16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <input type="search" id="menuSearch" aria-label="Search the menu" placeholder="Search dishes, drinks, desserts…">
+      </div>
+
+      <div class="menu-filters" role="group" aria-label="Filter by category">
+        <button class="filter-btn is-active" data-category="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-category="fast-food" aria-pressed="false">Fast Food</button>
+        <button class="filter-btn" data-category="bbq" aria-pressed="false">BBQ</button>
+        <button class="filter-btn" data-category="pizza" aria-pressed="false">Pizza</button>
+        <button class="filter-btn" data-category="burgers" aria-pressed="false">Burgers</button>
+        <button class="filter-btn" data-category="drinks" aria-pressed="false">Drinks</button>
+        <button class="filter-btn" data-category="desserts" aria-pressed="false">Desserts</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU GRID ===== -->
+  <section class="menu-section">
+    <div id="menuGrid" class="menu-grid">
+
+      <!-- Fast Food -->
+      <article class="food-card" data-category="fast-food" data-name="Fire-Roasted Wings" data-description="Smoked wings tossed in a charred chili glaze, served with pickled slaw.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-fastfood-1/480/384" alt="Fire-Roasted Wings" loading="lazy">
+          <span class="food-card__badge">Fast Food</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Fire-Roasted Wings</h3>
+            <span class="food-card__price">$12</span>
+          </div>
+          <p>Smoked wings tossed in a charred chili glaze, served with pickled slaw.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="fast-food" data-name="Crispy Calamari" data-description="Lightly fried calamari with smoked paprika aioli and a wedge of lemon.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-fastfood-2/480/384" alt="Crispy Calamari" loading="lazy">
+          <span class="food-card__badge">Fast Food</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Crispy Calamari</h3>
+            <span class="food-card__price">$13</span>
+          </div>
+          <p>Lightly fried calamari with smoked paprika aioli and a wedge of lemon.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="fast-food" data-name="Loaded Potato Skins" data-description="Crispy potato skins loaded with smoked cheddar, bacon, and scallion.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-fastfood-3/480/384" alt="Loaded Potato Skins" loading="lazy">
+          <span class="food-card__badge">Fast Food</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Loaded Potato Skins</h3>
+            <span class="food-card__price">$10</span>
+          </div>
+          <p>Crispy potato skins loaded with smoked cheddar, bacon, and scallion.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="fast-food" data-name="Charred Corn Ribs" data-description="Charcoal-grilled corn ribs brushed with chili-lime butter.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-fastfood-4/480/384" alt="Charred Corn Ribs" loading="lazy">
+          <span class="food-card__badge">Fast Food</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Charred Corn Ribs</h3>
+            <span class="food-card__price">$9</span>
+          </div>
+          <p>Charcoal-grilled corn ribs brushed with chili-lime butter.</p>
+        </div>
+      </article>
+
+      <!-- BBQ -->
+      <article class="food-card" data-category="bbq" data-name="Smoked Brisket Platter" data-description="Fourteen-hour smoked brisket, burnt ends, and house pickles.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-bbq-1/480/384" alt="Smoked Brisket Platter" loading="lazy">
+          <span class="food-card__badge">BBQ</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Smoked Brisket Platter</h3>
+            <span class="food-card__price">$28</span>
+          </div>
+          <p>Fourteen-hour smoked brisket, burnt ends, and house pickles.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="bbq" data-name="BBQ Pulled Pork Sandwich" data-description="Slow-smoked pulled pork, tangy slaw, toasted brioche bun.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-bbq-2/480/384" alt="BBQ Pulled Pork Sandwich" loading="lazy">
+          <span class="food-card__badge">BBQ</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>BBQ Pulled Pork Sandwich</h3>
+            <span class="food-card__price">$16</span>
+          </div>
+          <p>Slow-smoked pulled pork, tangy slaw, toasted brioche bun.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="bbq" data-name="Smoked Chicken Quarter" data-description="Hickory-smoked chicken quarter glazed with bourbon BBQ sauce.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-bbq-3/480/384" alt="Smoked Chicken Quarter" loading="lazy">
+          <span class="food-card__badge">BBQ</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Smoked Chicken Quarter</h3>
+            <span class="food-card__price">$19</span>
+          </div>
+          <p>Hickory-smoked chicken quarter glazed with bourbon BBQ sauce.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="bbq" data-name="St. Louis Ribs" data-description="Dry-rubbed half rack smoked low and slow, finished over open flame.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-bbq-4/480/384" alt="St. Louis Ribs" loading="lazy">
+          <span class="food-card__badge">BBQ</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>St. Louis Ribs</h3>
+            <span class="food-card__price">$24</span>
+          </div>
+          <p>Dry-rubbed half rack smoked low and slow, finished over open flame.</p>
+        </div>
+      </article>
+
+      <!-- Pizza -->
+      <article class="food-card" data-category="pizza" data-name="Wood-Fired Margherita" data-description="San Marzano tomato, fresh mozzarella, torn basil, cold-pressed olive oil.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-pizza-1/480/384" alt="Wood-Fired Margherita" loading="lazy">
+          <span class="food-card__badge">Pizza</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Wood-Fired Margherita</h3>
+            <span class="food-card__price">$18</span>
+          </div>
+          <p>San Marzano tomato, fresh mozzarella, torn basil, cold-pressed olive oil.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="pizza" data-name="Pepperoni & Fire Honey" data-description="Spicy pepperoni and mozzarella with a drizzle of chili-infused honey.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-pizza-2/480/384" alt="Pepperoni & Fire Honey Pizza" loading="lazy">
+          <span class="food-card__badge">Pizza</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Pepperoni &amp; Fire Honey</h3>
+            <span class="food-card__price">$19</span>
+          </div>
+          <p>Spicy pepperoni and mozzarella with a drizzle of chili-infused honey.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="pizza" data-name="Wild Mushroom & Truffle" data-description="Roasted wild mushrooms, taleggio, and truffle oil on a charred crust.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-pizza-3/480/384" alt="Wild Mushroom & Truffle Pizza" loading="lazy">
+          <span class="food-card__badge">Pizza</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Wild Mushroom &amp; Truffle</h3>
+            <span class="food-card__price">$20</span>
+          </div>
+          <p>Roasted wild mushrooms, taleggio, and truffle oil on a charred crust.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="pizza" data-name="BBQ Chicken Pizza" data-description="Smoked chicken, red onion, and bourbon BBQ sauce.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-pizza-4/480/384" alt="BBQ Chicken Pizza" loading="lazy">
+          <span class="food-card__badge">Pizza</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>BBQ Chicken Pizza</h3>
+            <span class="food-card__price">$19</span>
+          </div>
+          <p>Smoked chicken, red onion, and bourbon BBQ sauce.</p>
+        </div>
+      </article>
+
+      <!-- Burgers -->
+      <article class="food-card" data-category="burgers" data-name="Ember Smash Burger" data-description="Double smashed patty, charred onion, smoked cheddar, ember sauce.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-burgers-1/480/384" alt="Ember Smash Burger" loading="lazy">
+          <span class="food-card__badge">Burgers</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Ember Smash Burger</h3>
+            <span class="food-card__price">$16</span>
+          </div>
+          <p>Double smashed patty, charred onion, smoked cheddar, ember sauce.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="burgers" data-name="Smoked Cheddar Burger" data-description="Flame-grilled beef patty with smoked cheddar and pickled jalapeño.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-burgers-2/480/384" alt="Smoked Cheddar Burger" loading="lazy">
+          <span class="food-card__badge">Burgers</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Smoked Cheddar Burger</h3>
+            <span class="food-card__price">$15</span>
+          </div>
+          <p>Flame-grilled beef patty with smoked cheddar and pickled jalapeño.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="burgers" data-name="BBQ Bacon Burger" data-description="Applewood bacon, crispy onions, and a bourbon BBQ glaze.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-burgers-3/480/384" alt="BBQ Bacon Burger" loading="lazy">
+          <span class="food-card__badge">Burgers</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>BBQ Bacon Burger</h3>
+            <span class="food-card__price">$17</span>
+          </div>
+          <p>Applewood bacon, crispy onions, and a bourbon BBQ glaze.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="burgers" data-name="Mushroom Swiss Burger" data-description="Wild mushrooms, melted swiss, and roasted garlic aioli.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-burgers-4/480/384" alt="Mushroom Swiss Burger" loading="lazy">
+          <span class="food-card__badge">Burgers</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Mushroom Swiss Burger</h3>
+            <span class="food-card__price">$16</span>
+          </div>
+          <p>Wild mushrooms, melted swiss, and roasted garlic aioli.</p>
+        </div>
+      </article>
+
+      <!-- Drinks -->
+      <article class="food-card" data-category="drinks" data-name="Charred Citrus Lemonade" data-description="House-made lemonade with a hint of smoke and fresh mint.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-drinks-1/480/384" alt="Charred Citrus Lemonade" loading="lazy">
+          <span class="food-card__badge">Drinks</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Charred Citrus Lemonade</h3>
+            <span class="food-card__price">$5</span>
+          </div>
+          <p>House-made lemonade with a hint of smoke and fresh mint.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="drinks" data-name="Spiced Chai Latte" data-description="Slow-steeped spiced chai with steamed milk.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-drinks-2/480/384" alt="Spiced Chai Latte" loading="lazy">
+          <span class="food-card__badge">Drinks</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Spiced Chai Latte</h3>
+            <span class="food-card__price">$5</span>
+          </div>
+          <p>Slow-steeped spiced chai with steamed milk.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="drinks" data-name="Sparkling Hibiscus Soda" data-description="Hibiscus syrup, soda water, and a twist of lime.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-drinks-3/480/384" alt="Sparkling Hibiscus Soda" loading="lazy">
+          <span class="food-card__badge">Drinks</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Sparkling Hibiscus Soda</h3>
+            <span class="food-card__price">$4</span>
+          </div>
+          <p>Hibiscus syrup, soda water, and a twist of lime.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="drinks" data-name="Smoked Maple Cold Brew" data-description="Cold brew coffee with smoked maple syrup and cream.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-drinks-4/480/384" alt="Smoked Maple Cold Brew" loading="lazy">
+          <span class="food-card__badge">Drinks</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Smoked Maple Cold Brew</h3>
+            <span class="food-card__price">$6</span>
+          </div>
+          <p>Cold brew coffee with smoked maple syrup and cream.</p>
+        </div>
+      </article>
+
+      <!-- Desserts -->
+      <article class="food-card" data-category="desserts" data-name="Charred Pineapple Sundae" data-description="Fire-charred pineapple, vanilla bean ice cream, toasted coconut.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-desserts-1/480/384" alt="Charred Pineapple Sundae" loading="lazy">
+          <span class="food-card__badge">Desserts</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Charred Pineapple Sundae</h3>
+            <span class="food-card__price">$10</span>
+          </div>
+          <p>Fire-charred pineapple, vanilla bean ice cream, toasted coconut.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="desserts" data-name="S'mores Tart" data-description="Dark chocolate tart, toasted marshmallow, graham crumble.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-desserts-2/480/384" alt="S'mores Tart" loading="lazy">
+          <span class="food-card__badge">Desserts</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>S'mores Tart</h3>
+            <span class="food-card__price">$9</span>
+          </div>
+          <p>Dark chocolate tart, toasted marshmallow, graham crumble.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="desserts" data-name="Honey Fig Cheesecake" data-description="Creamy cheesecake topped with roasted figs and local honey.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-desserts-3/480/384" alt="Honey Fig Cheesecake" loading="lazy">
+          <span class="food-card__badge">Desserts</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Honey Fig Cheesecake</h3>
+            <span class="food-card__price">$11</span>
+          </div>
+          <p>Creamy cheesecake topped with roasted figs and local honey.</p>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="desserts" data-name="Dark Chocolate Lava Cake" data-description="Warm chocolate cake with a molten center, vanilla gelato.">
+        <div class="food-card__image">
+          <img src="https://picsum.photos/seed/menu-desserts-4/480/384" alt="Dark Chocolate Lava Cake" loading="lazy">
+          <span class="food-card__badge">Desserts</span>
+        </div>
+        <div class="food-card__body">
+          <div class="food-card__title-row">
+            <h3>Dark Chocolate Lava Cake</h3>
+            <span class="food-card__price">$12</span>
+          </div>
+          <p>Warm chocolate cake with a molten center, vanilla gelato.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <p id="menuEmpty" class="menu-empty" hidden>No dishes match your search. Try a different term or category.</p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="navbar__brand">
+          <svg class="navbar__logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20 4C20 4 11 13 11 22.5C11 28.8513 14.9249 33.5 20 33.5C25.0751 33.5 29 28.8513 29 22.5C29 19 27 16 27 16C27 16 26 19.5 23.5 21C23.5 21 25 14 20 4Z" fill="currentColor"/>
+          </svg>
+          <span class="navbar__name">Hearth&nbsp;&amp;&nbsp;Ember</span>
+        </a>
+        <p>A wood-fired kitchen built around slow food, local ingredients, and a room people linger in.</p>
+
+        <div class="footer__socials">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M14 9H16.5V6H14C12.067 6 10.5 7.567 10.5 9.5V11.5H8.5V14.5H10.5V20H13.5V14.5H15.8L16.5 11.5H13.5V9.5C13.5 9.224 13.724 9 14 9Z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.6"/><circle cx="16.4" cy="7.6" r="0.9" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 5L19 19M19 5L5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="index.html#reserve">Reservations</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>123 Ember Lane<br>Lahore, Punjab</p>
+        <p>Tue&ndash;Sun, 5pm&ndash;11pm<br>Closed Mondays</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <p><a href="tel:+923001234567">+92 300 1234567</a></p>
+        <p><a href="mailto:hello@hearthandember.com">hello@hearthandember.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 Hearth &amp; Ember. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

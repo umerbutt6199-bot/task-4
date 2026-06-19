@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hearth & Ember | Wood-Fired Kitchen</title>
+  <meta name="description" content="Hearth & Ember is a wood-fired restaurant serving slow-cooked, locally sourced food in a warm, unhurried dining room.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__brand">
+        <svg class="navbar__logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 4C20 4 11 13 11 22.5C11 28.8513 14.9249 33.5 20 33.5C25.0751 33.5 29 28.8513 29 22.5C29 19 27 16 27 16C27 16 26 19.5 23.5 21C23.5 21 25 14 20 4Z" fill="currentColor"/>
+        </svg>
+        <span class="navbar__name">Hearth&nbsp;&amp;&nbsp;Ember</span>
+      </a>
+
+      <div class="navbar__menu" id="primaryNav">
+        <nav class="navbar__nav">
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="#why-us">Why Us</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="#reserve" class="btn btn--ember navbar__cta">Reserve a Table</a>
+      </div>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__media">
+      <img src="https://picsum.photos/seed/hearth-hero/1800/1000" alt="" loading="eager">
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow eyebrow--light">Wood-fired, slow-cooked, never rushed</p>
+      <h1 class="hero__heading">Real fire.<br>Real food.<br>Real flavor.</h1>
+      <p class="hero__sub">Every dish at Hearth &amp; Ember passes through real flame before it reaches your table. No shortcuts, no microwaves &mdash; just patience and good wood.</p>
+      <div class="hero__actions">
+        <a href="#reserve" class="btn btn--ember">Reserve a Table</a>
+        <a href="menu.html" class="btn btn--ghost">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED DISHES ===== -->
+  <section class="dishes" id="dishes">
+    <div class="section-head">
+      <p class="eyebrow">From the wood-fired oven</p>
+      <h2>Featured Dishes</h2>
+      <p class="section-head__sub">A handful of the plates people drive across town for. The full menu changes with the seasons &mdash; these don't leave it often.</p>
+    </div>
+
+    <div class="dish-grid">
+      <article class="dish-card">
+        <div class="dish-card__image">
+          <img src="https://picsum.photos/seed/hearth-lamb/520/420" alt="Smoked lamb shoulder with fig glaze" loading="lazy">
+        </div>
+        <div class="dish-card__body">
+          <div class="dish-card__title-row">
+            <h3>Smoked Lamb Shoulder</h3>
+            <span class="dish-card__price">$32</span>
+          </div>
+          <p>Smoked low and slow for fourteen hours, finished with a fig glaze and charred onion.</p>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <div class="dish-card__image">
+          <img src="https://picsum.photos/seed/hearth-pizza/520/420" alt="Wood-fired margherita pizza" loading="lazy">
+        </div>
+        <div class="dish-card__body">
+          <div class="dish-card__title-row">
+            <h3>Wood-Fired Margherita</h3>
+            <span class="dish-card__price">$18</span>
+          </div>
+          <p>San Marzano tomato, fresh mozzarella, torn basil, a finish of cold-pressed olive oil.</p>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <div class="dish-card__image">
+          <img src="https://picsum.photos/seed/hearth-octopus/520/420" alt="Charred octopus with smoked paprika" loading="lazy">
+        </div>
+        <div class="dish-card__body">
+          <div class="dish-card__title-row">
+            <h3>Charred Octopus</h3>
+            <span class="dish-card__price">$26</span>
+          </div>
+          <p>Smoked paprika, lemon, and a side of crisp fire-roasted potato.</p>
+        </div>
+      </article>
+
+      <article class="dish-card">
+        <div class="dish-card__image">
+          <img src="https://picsum.photos/seed/hearth-carrots/520/420" alt="Embered carrots with whipped feta" loading="lazy">
+        </div>
+        <div class="dish-card__body">
+          <div class="dish-card__title-row">
+            <h3>Embered Carrots</h3>
+            <span class="dish-card__price">$14</span>
+          </div>
+          <p>Honey glaze, whipped feta, a scatter of dukkah for crunch.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="dishes__more">
+      <a href="menu.html" class="btn btn--ember">View Full Menu</a>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="why-us" id="why-us">
+    <div class="why-us__image">
+      <img src="https://picsum.photos/seed/hearth-kitchen/760/860" alt="Open wood-fired kitchen at Hearth and Ember" loading="lazy">
+    </div>
+
+    <div class="why-us__content">
+      <p class="eyebrow">Why people keep coming back</p>
+      <h2>It's the fire. Mostly.</h2>
+
+      <ul class="why-us__list">
+        <li>
+          <div class="why-us__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C12 2 5 9 5 14.5C5 18.6421 8.13401 22 12 22C15.866 22 19 18.6421 19 14.5C19 11.5 17.5 9 17.5 9C17.5 9 16.8 12 14.5 13C14.5 13 15.8 8 12 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3>Open wood-fired kitchen</h3>
+            <p>Watch every dish come together over real flame, just a few feet from your table.</p>
+          </div>
+        </li>
+        <li>
+          <div class="why-us__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 13C4 13 7 4 16 4C16 4 18 9 14 13C10 17 4 13 4 13Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 20L11 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3>Locally sourced ingredients</h3>
+            <p>We work with nearby farms and fishmongers, so the menu shifts with the seasons.</p>
+          </div>
+        </li>
+        <li>
+          <div class="why-us__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3L14.5 8.5L20.5 9.3L16 13.3L17.2 19.3L12 16.3L6.8 19.3L8 13.3L3.5 9.3L9.5 8.5L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3>Award-winning chefs</h3>
+            <p>Our kitchen is led by chefs trained across some of Europe's best fire-cooking restaurants.</p>
+          </div>
+        </li>
+        <li>
+          <div class="why-us__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 18V11C4 9.34315 5.34315 8 7 8H17C18.6569 8 20 9.34315 20 11V18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 18H22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M6 8V6C6 5.44772 6.44772 5 7 5H17C17.5523 5 18 5.44772 18 6V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3>Warm, unhurried atmosphere</h3>
+            <p>No rigid time slots, no rush to turn the table &mdash; just good food and good company.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head">
+      <p class="eyebrow">What guests are saying</p>
+      <h2>Customer Testimonials</h2>
+    </div>
+
+    <div class="testimonial-grid">
+      <figure class="testimonial-card">
+        <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>The lamb shoulder fell apart with one touch of the fork. We've already booked our next visit.</blockquote>
+        <figcaption>
+          <span class="avatar">SM</span>
+          <span>
+            <strong>Sarah M.</strong>
+            <small>Regular guest</small>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="testimonial-card">
+        <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>Best wood-fired pizza in the city, hands down. The crust has just the right amount of char.</blockquote>
+        <figcaption>
+          <span class="avatar">DR</span>
+          <span>
+            <strong>David R.</strong>
+            <small>First-time visitor</small>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="testimonial-card">
+        <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>Service was warm and unhurried &mdash; felt like eating at a friend's house, except the friend can really cook.</blockquote>
+        <figcaption>
+          <span class="avatar">AT</span>
+          <span>
+            <strong>Amelia T.</strong>
+            <small>Regular guest</small>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#" class="navbar__brand">
+          <svg class="navbar__logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20 4C20 4 11 13 11 22.5C11 28.8513 14.9249 33.5 20 33.5C25.0751 33.5 29 28.8513 29 22.5C29 19 27 16 27 16C27 16 26 19.5 23.5 21C23.5 21 25 14 20 4Z" fill="currentColor"/>
+          </svg>
+          <span class="navbar__name">Hearth&nbsp;&amp;&nbsp;Ember</span>
+        </a>
+        <p>A wood-fired kitchen built around slow food, local ingredients, and a room people linger in.</p>
+
+        <div class="footer__socials">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M14 9H16.5V6H14C12.067 6 10.5 7.567 10.5 9.5V11.5H8.5V14.5H10.5V20H13.5V14.5H15.8L16.5 11.5H13.5V9.5C13.5 9.224 13.724 9 14 9Z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.6"/><circle cx="16.4" cy="7.6" r="0.9" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 5L19 19M19 5L5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="#">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#reserve">Reservations</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>123 Ember Lane<br>Lahore, Punjab</p>
+        <p>Tue&ndash;Sun, 5pm&ndash;11pm<br>Closed Mondays</p>
+      </div>
+
+      <div class="footer__col" id="reserve">
+        <h4>Contact</h4>
+        <p><a href="tel:+923001234567">+92 300 1234567</a></p>
+        <p><a href="mailto:hello@hearthandember.com">hello@hearthandember.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 Hearth &amp; Ember. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
